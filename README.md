@@ -30,7 +30,7 @@ Computer Science student at PUCIT focused on backend and full-stack development 
 | | |
 |---|---|
 | **Stack** | Unity (C#) · Universal Render Pipeline · Custom metaball shader · Unity Input System · Audiokinetic Wwise |
-| **Key detail** | Built with a team of 3 as a 2D endless runner where the player controls a stream of water and health is the number of droplets left. Hazards report hits through a shared event instead of touching the HUD or audio directly, and biome layouts live in a ScriptableObject, so new hazards and biomes need little or no change to existing code. *(Add your role here, e.g. "I built the hazard system and world generation.")* |
+| **Key detail** | Built with a team of 3 as a 2D endless runner where the player controls a stream of water and health is the number of droplets left. Hazards report hits through a shared event instead of touching the HUD or audio directly, and biome layouts live in a ScriptableObject, so new hazards and biomes need little or no change to existing code. |
 | **Impact** | Shipped a complete, playable game: procedural biome streaming across 5 biomes, 5 Will-based abilities, 5 hazard types, 4 game modes, a day/night cycle that drives adaptive audio, and a menu generated entirely from code. Builds for Windows and macOS. |
 
 ### [url-security-scanner](https://github.com/meryem-cmd/url-security-scanner)
